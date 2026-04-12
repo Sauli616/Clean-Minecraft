@@ -1,10 +1,10 @@
-# ✨ QOL Mods
+#  QOL Mods
 
 A collection of quality-of-life mods to improve your Minecraft experience.
 
 ---
 
-## 🧭 Interface & HUD
+##  Interface & HUD
 
 ### [BetterF3](https://modrinth.com/mod/betterf3)  
 Replaces Minecraft's default debug HUD with a highly customizable and more readable version.
@@ -23,7 +23,7 @@ Adds an in-game menu to view and manage installed mods.
 
 ---
 
-## 🎮 Gameplay Improvements
+##  Gameplay Improvements
 
 ### [BetterHurtCam](https://modrinth.com/mod/betterhurtcam)  
 An improved version of the no-hurt camera effect.
@@ -42,7 +42,7 @@ Handles eating client-side to prevent server-side slowdowns.
 
 ---
 
-## 🌍 World & Rendering
+##  World & Rendering
 
 ### [Bobby](https://modrinth.com/mod/bobby)  
 Allows render distances beyond the server’s view distance.
@@ -55,7 +55,7 @@ Adjust brightness and enable fullbright-like visibility.
 
 ---
 
-## 🚤 Movement & Perspective
+##  Movement & Perspective
 
 ### [Freecam](https://modrinth.com/mod/freecam)  
 Highly customizable free camera mode.
@@ -65,7 +65,7 @@ Lets you see held items while riding a boat.
 
 ---
 
-## 📦 Inventory & Controls
+##  Inventory & Controls
 
 ### [Controlling](https://modrinth.com/mod/controlling)  
 Adds a search bar to the key bindings menu.
@@ -75,7 +75,7 @@ Adds item scrolling, inventory sorting, and more.
 
 ---
 
-## 💬 Chat & Social
+##  Chat & Social
 
 ### [Compact Chat](https://modrinth.com/mod/compact-chat)  
 Removes duplicate messages to keep chat clean.
@@ -85,14 +85,14 @@ Disables chat reporting where possible.
 
 ---
 
-## 🔊 Audio
+##  Audio
 
 ### [Sound Controller](https://modrinth.com/mod/sound-controller)  
 Provides full control over individual sound volumes.
 
 ---
 
-## ⚙️ Utility & Misc
+## Utility & Misc
 
 ### [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders)  
 Enables borderless fullscreen mode.
